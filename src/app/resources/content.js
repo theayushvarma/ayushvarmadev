@@ -1,12 +1,10 @@
-import { InlineCode } from "@/once-ui/components";
-
 const person = {
   firstName: "Ayush",
   lastName: "Varma",
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Software Engineer · Commerce Platforms & Distributed Systems · Node.js, React & GraphQL",
+  role: "Team Lead & Forward Deployed Engineer (FDE) · Shopify Plus, Headless & Apps · AI, 3D/AR & SaaS for Jewellery",
   avatar: "/images/avatar.jpg",
   email: "vayush798@gmail.com",
   // Single source of truth for the number. `phone` is the display form,
@@ -27,8 +25,8 @@ const newsletter = {
   title: <>Subscribe to {person.firstName}'s Newsletter</>,
   description: (
     <>
-      Notes on commerce architecture, API design, and building 3D product
-      experiences for the web.
+      Notes on jewellery technology: AI agents, 3D and AR try-on, Shopify Plus and
+      delivering software inside real client businesses.
     </>
   ),
 };
@@ -68,48 +66,56 @@ const social = [
 
 const home = {
   label: "Home",
-  title: `${person.name} — Software Engineer · Commerce Platforms & Distributed Systems`,
-  description: `Software engineer with 3 years building production commerce systems: a multi-tenant platform across 5 markets and 5 currencies, a headless React + GraphQL layer, a published marketplace app, and 3D/AR product experiences in Three.js.`,
-  headline: <>I build commerce systems that run in five countries</>,
+  title: `${person.name} — Team Lead & Forward Deployed Engineer · AI, 3D/AR & Shopify for Jewellery`,
+  description: `Ayush Varma is a Team Lead and Forward Deployed Engineer who builds AI, 3D/AR and SaaS for diamond and jewellery brands: 40+ clients delivered, 13+ engineers led, four SaaS products, and a Shopify App Store app rated 5.0.`,
+  headline: <>I build the AI, 3D and commerce technology behind online jewellery brands</>,
   subline: (
     <>
-      I'm {person.firstName}, a software engineer at The Diamond Port — promoted through four
-      roles in 3 years and now leading a small engineering team. I architected a multi-tenant
-      platform serving 5 international markets across 5 currencies, designed the headless
-      React + GraphQL layer behind it, and shipped a product to two independent public
-      marketplaces. Lately: LLM automation over commerce APIs, and photoreal 3D product
-      viewers with browser AR.
+      I'm {person.firstName}, Team Lead and Forward Deployed Engineer at The Diamond Port.
+      Jewellery businesses bring me a problem; I take the requirements, design the
+      architecture, build it with my team of 13+ engineers, and deploy it in the client's
+      live environment. I have done this for 40+ clients and built four SaaS products,
+      including a Shopify App Store app rated 5.0 and a 3D application with integrated AR
+      and AI.
     </>
   ),
   seo: {
-    title: "Ayush Varma — Software Engineer · Commerce Platforms, Distributed Systems & AI",
+    title: "Ayush Varma — Team Lead & Forward Deployed Engineer · Shopify Expert · AI, 3D/AR & SaaS for Jewellery",
     description:
-      "Software engineer: multi-tenant commerce architecture, API design in REST and GraphQL, headless storefronts in React and Next.js, Node.js backends, LLM automation pipelines, and 3D/AR commerce with Three.js and React Three Fiber.",
+      "Team Lead and Forward Deployed Engineer for diamond and jewellery brands: Shopify Plus, headless commerce and apps, AI agents and LLM automation, AR try-on, real-time 3D with Three.js, and SaaS products. 40+ clients delivered.",
     keywords: [
       "Ayush Varma",
-      "software engineer",
-      "full stack engineer",
-      "backend engineer",
-      "Node.js developer",
-      "React developer",
-      "Next.js engineer",
-      "GraphQL",
-      "TypeScript",
-      "system design",
-      "distributed systems",
-      "API design",
-      "multi-tenant architecture",
-      "headless commerce",
-      "eCommerce engineer",
-      "LLM automation",
+      "forward deployed engineer",
+      "FDE",
+      "team lead",
+      "engineering lead",
+      "jewellery technology",
+      "jewelry tech",
+      "diamond industry software",
+      "Shopify expert",
+      "Shopify Plus developer",
+      "headless Shopify",
+      "Shopify Hydrogen",
       "Shopify app developer",
       "Shopify Functions",
       "checkout extensibility",
+      "AI agents",
+      "LLM automation",
+      "RAG",
+      "AI product recommendations",
+      "AI to CAD",
+      "image to CAD",
+      "AR try-on developer",
+      "virtual ring try-on",
+      "3D jewellery viewer",
       "Three.js developer",
       "React Three Fiber",
-      "3D web developer",
-      "AR try-on developer",
-      "WebGL engineer",
+      "SaaS developer",
+      "solution architecture",
+      "Next.js engineer",
+      "Node.js developer",
+      "GraphQL",
+      "TypeScript",
     ],
   },
 };
@@ -132,34 +138,38 @@ const about = {
     // Plain-string mirror of the JSX below. Used for schema.org JSON-LD, which
     // cannot serialize a React element.
     plainDescription:
-      "I'm Ayush Varma, a software engineer with 3 years at The Diamond Port, promoted through four roles from React intern to Senior Engineer, and now leading a small engineering team. I architected a multi-tenant commerce platform across 5 markets and 5 currencies, designed a headless React + GraphQL layer, built a multi-supplier B2B aggregation platform over 2,000+ SKUs, and ship 3D product experiences with Three.js and React Three Fiber.",
+      "I'm Ayush Varma, Team Lead and Forward Deployed Engineer at The Diamond Port. In 3 years I grew from intern to leading 13+ engineers and delivered solutions for 40+ diamond and jewellery businesses. I take client requirements, design the architecture, build with my team and deploy in the client's live environment. I am a Shopify expert across Plus, headless and apps, and have built four SaaS products, including a Shopify App Store app rated 5.0 and a 3D application with integrated AR and AI, plus AI agents that removed about 780 engineer-hours of manual work a year.",
     description: (
       <>
-        I'm {person.name}, a software engineer with 3 years at a single employer — promoted
-        through four roles, from React intern to Senior Engineer, and now leading a small
-        engineering team across our commerce, AI and 3D tracks. I design and ship end to end,
-        from data model to deployed UI.
+        I'm {person.name}, <strong>Team Lead and Forward Deployed Engineer (FDE)</strong> at
+        The Diamond Port. Jewellery businesses bring me a problem. I take the requirements
+        myself, design the architecture, plan the delivery, build the solution with my team,
+        deploy it in the client's live environment, and support it after launch. In 3 years I
+        have done this for 40+ client businesses and grown from intern to leading 13+
+        engineers.
         <br /><br />
-        The core of my work is a <strong>multi-tenant commerce platform</strong> serving 5
-        international markets across 5 currencies, each with independent catalog, pricing, tax
-        and fulfilment configuration, unified behind a shared component library and a single
-        analytics layer. On top of it I designed a headless React + Storefront API + GraphQL
-        layer that decoupled the frontend from platform theme constraints, and built a
-        multi-supplier B2B aggregation platform in Next.js over a 2,000+ SKU catalog ingested
-        from heterogeneous supplier APIs across six countries.
+        <strong>Leadership.</strong> I lead 13+ engineers across commerce, AI and 3D: hiring,
+        performance reviews, sprint and delivery planning, architecture and code review. I am
+        also the main technical contact for clients.
         <br /><br />
-        I also own a product shipped to two independent public marketplaces — a ring
-        configurator live on the Shopify App Store since July 2024 and on the WordPress.org
-        plugin directory. I took it through platform review and have owned every release since.
+        <strong>Shopify.</strong> I work across Shopify Plus, headless and apps: 10+ stores, a
+        multi-tenant platform for 5 markets in 5 currencies, headless storefronts on Hydrogen
+        and the Storefront GraphQL API, checkout logic with Shopify Functions, and a public
+        Shopify App Store app that has been rated 5.0 since July 2024.
         <br /><br />
-        Since 2025 I've been building 3D for the web — Three.js and React Three Fiber viewers
-        that turn raw CAD files into photoreal, configurable products, with browser AR try-on.
-        That work became <InlineCode>i3dStudio</InlineCode>.
+        <strong>SaaS products.</strong> I have built four: a 3D application with integrated AR
+        and AI that turns CAD files into photoreal, configurable products in the browser; a
+        ring builder on the Shopify App Store and WordPress.org; a white-label B2B supplier
+        platform over a 2,000+ SKU catalog from supplier APIs in six countries; and an AI
+        automation platform.
         <br /><br />
-        What I care about most is the decision behind the code. Choosing five separate stores
-        over one multi-market instance, moving checkout logic into sandboxed serverless
-        functions instead of legacy scripts, factoring a shared section library to offset
-        duplicated deploys — those calls mattered more than any individual feature I shipped.
+        <strong>AI.</strong> I have shipped AI agents for inventory sync, order reporting and
+        catalog enrichment that removed about 780 engineer-hours of manual work a year, along
+        with AI product recommendations, AI assistants, and AI-to-CAD and image-to-CAD tools.
+        <br /><br />
+        What I care about most is the decision behind the code: understanding what the client
+        actually needs, and choosing the architecture that will still work for them two years
+        later.
       </>
     ),
   },
@@ -170,124 +180,122 @@ const about = {
       {
         company: "The Diamond Port",
         timeframe: "Apr 2026 – Present",
-        role: "Senior Engineer, Commerce Platform & AI",
+        role: "Team Lead & Forward Deployed Engineer (FDE)",
         achievements: [
           <>
-            <strong>Lead a small engineering team</strong> across the commerce, AI and 3D tracks —
-            setting technical direction and architecture, running code review, defining release
-            and QA standards, and onboarding and mentoring engineers into the codebase.
+            <strong>Lead a team of 13+ engineers</strong> across commerce, AI and 3D — hiring,
+            performance reviews, sprint and delivery planning, architecture, code review, and
+            release and QA standards.
           </>,
           <>
-            Architected and operate a <strong>multi-tenant commerce platform</strong> serving 5
-            international markets (AU, UK, DE, US, IN) across 5 currencies — each with
-            independent catalog, pricing, tax and fulfilment configuration, unified behind a
-            shared component library and a single analytics layer.
+            Act as the company's <strong>forward deployed engineer</strong>: take requirements
+            directly from client founders, write the scope, architecture and delivery plan,
+            then build and deploy in the client's live environment and support it after launch.
           </>,
           <>
-            Designed and shipped <strong>LLM-based automation services</strong> in Node.js over
-            the GraphQL Admin API for inventory synchronisation, order reporting and catalog
-            enrichment across all 5 storefronts — eliminating roughly 780 engineer-hours per
-            year of manual operations.
+            Delivered solutions for <strong>40+ jewellery and diamond businesses</strong>,
+            including international clients, and fed what I learned in the field back into our
+            products.
           </>,
           <>
-            Own a <strong>publicly distributed commerce application</strong> end to end — Remix,
-            Node.js and React with App Bridge, Polaris, OAuth and session storage, backed by
-            Admin GraphQL and webhook-driven event handling — architecture, release, monitoring
-            and support across two years in market.
+            Lead <strong>four SaaS products</strong>: a 3D application with integrated AR and
+            AI, a Shopify App Store ring builder rated 5.0, a white-label B2B supplier platform
+            and an AI automation platform.
           </>,
           <>
-            Delivered <strong>server-side checkout customisation</strong> through sandboxed
-            serverless functions distributed via the app: discount logic, cart and checkout
-            validation, delivery and payment customisation, and cart transformation.
+            Built <strong>AI agents</strong> in Node.js over the Shopify GraphQL Admin API for
+            inventory sync, order reporting and catalog enrichment across 5 storefronts —
+            removing about 780 engineer-hours of manual work a year.
           </>,
           <>
-            Led a <strong>vendor-deadline platform migration</strong> ahead of the 26 Aug 2026
-            cutoff — audited legacy checkout scripts across the estate, mapped each behaviour to
-            a supported extension point, and rebuilt them with zero customer-facing regression.
+            Shipped <strong>AI solutions for clients</strong>: product recommendations, AI
+            assistants and chatbots, and AI-to-CAD and image-to-CAD tools.
+          </>,
+          <>
+            Architect and run <strong>10+ Shopify stores (Plus and headless)</strong> and a
+            multi-tenant platform for 5 markets (AU, UK, DE, US, IN) in 5 currencies, each with
+            its own catalog, pricing, tax and fulfilment.
+          </>,
+          <>
+            Built <strong>checkout logic with Shopify Functions</strong> — discounts, cart and
+            checkout validation, delivery and payment rules — and migrated all legacy checkout
+            scripts before the Aug 2026 vendor deadline with zero customer-facing regression.
           </>,
         ],
       },
       {
         company: "The Diamond Port",
         timeframe: "Apr 2025 – Mar 2026",
-        role: "Full Stack Developer — International Commerce",
+        role: "Full Stack Developer — International Commerce & SaaS",
         achievements: [
+          <>
+            Built <strong>thediamondport.com</strong>, a white-label B2B/B2C supplier SaaS in
+            Next.js and Tailwind over a 2,000+ SKU catalog from supplier APIs in six countries —
+            schema normalisation, caching, multi-currency pricing, markup rules and white-label
+            embeds. Replaced manual ordering and cut order processing time by about 70%.
+          </>,
+          <>
+            Started and led the <strong>3D track</strong> — Three.js and React Three Fiber
+            configurators, CAD ingestion and GLTF/GLB pipelines — which became the company's 3D
+            SaaS application.
+          </>,
           <>
             Built and launched the <strong>5-market storefront estate</strong> from scratch —
             ringsofaustralia.com.au (AUD), ringsofuk.com (GBP), ringsofgermany.com (EUR),
-            preciouscarbon.com (USD) and premexa.in (INR).
+            preciouscarbon.com (USD) and premexa.in (INR) — choosing separate stores because
+            each market has its own legal entity and inventory.
           </>,
           <>
-            Chose separate stores over a single multi-market instance because each market carries
-            its own legal entity, inventory and merchandising team; offset the duplicated deploys
-            with a shared section library and one analytics layer across the estate.
+            Designed a <strong>headless Shopify architecture</strong> (Hydrogen, React,
+            Storefront GraphQL API) that cut frontend delivery time roughly 3x versus theme
+            development.
           </>,
           <>
-            Designed a <strong>headless commerce architecture</strong> (React + Storefront API +
-            GraphQL) decoupling the frontend from theme constraints — cutting frontend delivery
-            time roughly 3x versus traditional theme development.
+            Migrated <strong>three client platforms</strong> from Magento, WooCommerce and
+            BigCommerce to Shopify — catalog, customer and order data, metafields, 301
+            redirects and post-launch QA.
           </>,
           <>
-            Built <strong>thediamondport.com</strong>, a multi-supplier B2B/B2C aggregation
-            platform in Next.js and Tailwind over a 2,000+ SKU catalog ingested from
-            heterogeneous supplier APIs across six countries — schema normalisation, caching,
-            multi-currency pricing, markup rules and white-label iframe embeds. Replaced a fully
-            manual ordering process and cut order processing time by roughly 70%.
-          </>,
-          <>
-            Executed <strong>platform migrations</strong> from Magento, WooCommerce and
-            BigCommerce — catalog, customer and order data mapping, metafield modelling, URL and
-            301 redirect strategy, and post-launch QA.
-          </>,
-          <>
-            Integrated <strong>10+ third-party payment, logistics and analytics services</strong>{" "}
-            into a single unified data layer via REST and GraphQL with webhook-driven state
-            reconciliation.
-          </>,
-          <>
-            Started and led the 3D commerce track — Three.js and React Three Fiber configurators
-            and GLTF/GLB asset pipelines — which became i3dStudio.
+            Integrated <strong>10+ payment, logistics and analytics services</strong> into one
+            data layer via REST and GraphQL with webhook-driven reconciliation.
           </>,
         ],
       },
       {
         company: "The Diamond Port",
         timeframe: "Apr 2024 – Mar 2025",
-        role: "Frontend Engineer (React & Vue)",
+        role: "Frontend Engineer — React, Vue & Shopify Apps",
         achievements: [
           <>
-            Built the ring configurator that shipped to <strong>two public marketplaces</strong> —
-            published on the Shopify App Store in July 2024 at $1,499 one-time, rated 5.0 out of
-            5, and on WordPress.org with WooCommerce integration — and have owned every release
-            since.
+            Built the company's <strong>first SaaS product</strong>, a ring builder, and took it
+            through Shopify App Store review myself — live since July 2024 at $1,499 one-time,
+            rated 5.0 out of 5 — then released it on WordPress.org with WooCommerce
+            integration. I have owned every release since.
           </>,
           <>
             Built the shared component library adopted as the company UI standard, cutting
-            average feature build time by roughly <strong>30%</strong> across concurrent projects.
+            average feature build time by about <strong>30%</strong>.
           </>,
           <>
-            Shipped production React, Vue.js and ES6+ interfaces from Figma across international
-            markets, owning responsive behaviour and cross-browser QA.
+            Built custom Shopify themes and storefronts for clients from Figma in React, Vue and
+            Liquid, with responsive behaviour, cross-browser QA and WCAG accessibility.
           </>,
           <>
-            Drove Core Web Vitals work — code splitting, lazy loading, asset strategy — and
-            applied WCAG accessibility practices across all UI work.
-          </>,
-          <>
-            Delivered scroll-driven motion across production sites: GSAP with ScrollTrigger on
-            radiantsunenergy.com, and AOS with custom scroll-reveal systems on thechiku.in and
-            eye.hi-labsolution.org.
+            Delivered scroll-driven motion on client sites — GSAP with ScrollTrigger on
+            radiantsunenergy.com, and custom scroll-reveal on thechiku.in and
+            eye.hi-labsolution.org — tuned to hold Core Web Vitals on mobile.
           </>,
         ],
       },
       {
         company: "The Diamond Port",
         timeframe: "Oct 2023 – Mar 2024",
-        role: "React.js Intern",
+        role: "Software Engineer Intern",
         achievements: [
           <>
-            Shipped production React components and REST API integrations into live storefronts
-            within the first month, working in a Git pull-request and code-review workflow.
+            Shipped React components and REST API integrations into live client storefronts
+            within the first month, and built the first version of the ring builder (React,
+            Redux Toolkit) that later became the App Store product.
           </>,
         ],
       },
@@ -304,7 +312,7 @@ const about = {
             Master of Computer Applications (MCA) — Artificial Intelligence & Machine Learning.
             Jun 2024 – May 2026. Grade A. Coursework: data structures and algorithms,
             distributed systems, DBMS, operating systems, machine learning. Completed while
-            working full time as a software engineer.
+            working full time.
           </>
         ),
       },
@@ -324,34 +332,39 @@ const about = {
     title: "Technical Skills",
     skills: [
       {
-        title: "Systems & Architecture",
+        title: "Forward Deployed Engineering",
         description:
-          "Multi-tenant architecture, API design in REST and GraphQL, event-driven integration via webhooks, data modelling and schema normalisation, caching, third-party service integration, platform migration, performance optimisation. Architecture decision-making, technical documentation and handover runbooks.",
+          "Requirements gathering with client founders, scope documents, solution architecture, delivery planning, deployment in the client's live environment, handover and post-launch support. 40+ client businesses delivered.",
       },
       {
-        title: "Backend & APIs",
+        title: "Leadership",
         description:
-          "Node.js, Express, GraphQL, REST, MongoDB, MySQL, webhooks, OAuth and session management, OpenAPI specifications and typed SDKs.",
+          "Leading 13+ engineers: hiring and interviews, performance reviews, sprint and delivery planning, code review, release and QA standards, onboarding and mentoring.",
       },
       {
-        title: "Frontend",
+        title: "Shopify (Plus, Headless & Apps)",
         description:
-          "JavaScript (ES6+), TypeScript, React, Next.js, Vue.js, HTML5, CSS/SCSS, Tailwind CSS. GSAP with ScrollTrigger, AOS and custom scroll-reveal systems. Core Web Vitals, WCAG accessibility, cross-browser QA, Figma-to-production.",
+          "Shopify Plus, headless commerce with Hydrogen and the Storefront GraphQL API, app development (Remix, Node.js, React, App Bridge, Polaris), Shopify Functions and checkout extensibility, Admin GraphQL API, Liquid themes, metafield modelling, multi-store operations.",
       },
       {
         title: "AI & Automation",
         description:
-          "LLM API integration and prompt pipelines in Node.js over commerce GraphQL APIs — inventory sync, order reporting, catalog enrichment and recommendation systems, running unattended across five storefronts.",
+          "LLM API integration, AI agents and tool calling, RAG, evals, AI product recommendations, AI assistants, catalog enrichment, and AI-to-CAD and image-to-CAD tools. Agents run unattended across five storefronts.",
       },
       {
         title: "3D, AR & WebGL",
         description:
-          "Three.js, React Three Fiber, WebGL, GLTF/GLB pipelines and CAD ingestion (3DM, STL, OBJ, FBX, DAE, PLY), PBR materials, physically-based lighting, refraction and dispersion, 4K and turntable render export, browser AR try-on with camera tracking.",
+          "Three.js, React Three Fiber, WebGL, GLTF/GLB pipelines and CAD ingestion (3DM, STL, OBJ, FBX, DAE, PLY), PBR materials, refraction and dispersion, 4K render export, browser AR try-on with hand tracking and ring size estimation.",
       },
       {
-        title: "Commerce Platform",
+        title: "SaaS & Backend",
         description:
-          "Headless commerce (React + Storefront API + GraphQL), Shopify Hydrogen, Admin API, Shopify Functions and checkout extensibility, custom app development (Remix, Node.js, React, App Bridge, Polaris), Liquid themes and the Shopify CLI, metafield modelling, multi-store operations.",
+          "TypeScript, Python, Node.js, Express, GraphQL, REST, webhooks, OAuth, MySQL, MongoDB, multi-tenant architecture, tiered billing and credit metering, OpenAPI specifications and typed SDKs, Docker.",
+      },
+      {
+        title: "Frontend",
+        description:
+          "React, Next.js, Vue.js, JavaScript (ES6+), HTML5, CSS/SCSS, Tailwind CSS, GSAP, Core Web Vitals, WCAG accessibility, Figma-to-production.",
       },
       {
         title: "Migrations & Audits",
@@ -364,14 +377,14 @@ const about = {
 
 const blog = {
   label: "Blog",
-  title: "Notes on commerce architecture, 3D on the web, and shipping software",
+  title: "Notes on jewellery technology: AI, 3D/AR, Shopify and client delivery",
   description: `Technical write-ups and build logs from ${person.name}.`,
 };
 
 const work = {
   label: "Work",
   title: "Case Studies",
-  description: `Production commerce platforms, published marketplace apps, 3D/AR product experiences and automation systems built by ${person.name}.`,
+  description: `SaaS products, AI agents, 3D/AR experiences and Shopify platforms built for diamond and jewellery brands by ${person.name}.`,
 };
 
 const gallery = {
@@ -381,7 +394,7 @@ const gallery = {
   images: [
     {
       src: "/images/gallery/10.png",
-      alt: "Diamond Engagement RingBuilder — published Shopify App Store app, Remix and Node.js",
+      alt: "Diamond Engagement RingBuilder — Shopify App Store SaaS app rated 5.0, Remix and Node.js",
       orientation: "horizontal",
       href: "https://apps.shopify.com/tdp-ring-builder",
     },
@@ -392,8 +405,16 @@ const gallery = {
       href: "https://wordpress.org/plugins/tdp-ring-builder/",
     },
     {
+      src: "/images/gallery/15.png",
+      alt: "3D SaaS application with integrated AR and AI — CAD-to-web jewellery viewer with AR try-on, Three.js and React Three Fiber",
+      orientation: "horizontal",
+      // NOTE: this URL still contains the product name. Remove this whole entry
+      // if the name must not appear anywhere.
+      href: "https://i3dstudio.vercel.app",
+    },
+    {
       src: "/images/gallery/1.png",
-      alt: "The Diamond Port — multi-supplier B2B/B2C aggregation platform, Next.js, 2,000+ SKUs across six countries",
+      alt: "The Diamond Port — white-label B2B/B2C supplier SaaS, Next.js, 2,000+ SKUs across six countries",
       orientation: "horizontal",
       href: "https://thediamondport.com",
     },
@@ -404,38 +425,32 @@ const gallery = {
       href: "https://thediamondport.com",
     },
     {
-      src: "/images/gallery/15.png",
-      alt: "i3dStudio — CAD-to-web 3D product viewer with browser AR try-on, Three.js and React Three Fiber",
-      orientation: "horizontal",
-      href: "https://i3dstudio.vercel.app",
-    },
-    {
       src: "/images/gallery/2.png",
-      alt: "Rings of Australia — multi-tenant storefront, AUD market",
+      alt: "Rings of Australia — Shopify storefront, AUD market",
       orientation: "horizontal",
       href: "https://ringsofaustralia.com.au",
     },
     {
       src: "/images/gallery/19.png",
-      alt: "Rings of UK — multi-tenant storefront, GBP market",
+      alt: "Rings of UK — Shopify storefront, GBP market",
       orientation: "horizontal",
       href: "https://ringsofuk.com",
     },
     {
       src: "/images/gallery/20.png",
-      alt: "Rings of Germany — multi-tenant storefront, EUR market",
+      alt: "Rings of Germany — Shopify storefront, EUR market",
       orientation: "horizontal",
       href: "https://ringsofgermany.com",
     },
     {
       src: "/images/gallery/5.png",
-      alt: "Precious Carbon — multi-tenant storefront, USD market",
+      alt: "Precious Carbon — Shopify storefront, USD market",
       orientation: "horizontal",
       href: "https://www.preciouscarbon.com",
     },
     {
       src: "/images/gallery/6.png",
-      alt: "Premexa — multi-tenant storefront, INR market",
+      alt: "Premexa — Shopify storefront, INR market",
       orientation: "horizontal",
       href: "https://premexa.in",
     },
@@ -447,19 +462,19 @@ const gallery = {
     },
     {
       src: "/images/gallery/18.png",
-      alt: "Radiant Sun Energy — scroll-driven motion built with GSAP and ScrollTrigger",
+      alt: "Radiant Sun Energy — client site with scroll-driven motion, GSAP and ScrollTrigger",
       orientation: "horizontal",
       href: "https://www.radiantsunenergy.com",
     },
     {
       src: "/images/gallery/17.png",
-      alt: "The Chiku Orchard — event venue site with scroll-reveal animation",
+      alt: "The Chiku Orchard — client event venue site with scroll-reveal animation",
       orientation: "horizontal",
       href: "https://thechiku.in",
     },
     {
       src: "/images/gallery/16.png",
-      alt: "Hi-Lab Eye Hospital — healthcare site with scroll-driven motion",
+      alt: "Hi-Lab Eye Hospital — client healthcare site with scroll-driven motion",
       orientation: "horizontal",
       href: "https://eye.hi-labsolution.org",
     },
